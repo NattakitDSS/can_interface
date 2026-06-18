@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="paravan_param_path" default="$(find-pkg-share paravan_interface)/config/paravan_interface.param.yaml"/>
+  <arg name="paravan_diag_publisher_param_path" default="$(find-pkg-share paravan_interface)/config/paravan_diag_publisher.param.yaml"/>
+  <arg name="simulation" default="false"/>
+  <arg name="feedback_only" default="false" />
+
+  <!-- vehicle info -->
+  <arg name="vehicle_info_param_file" default="$(find-pkg-share vehicle_info_util)/config/vehicle_info.param.yaml"/>
+
+  <!-- paravan interface -->
+  <node pkg="paravan_interface" exec="paravan_interface" name="paravan_interface" output="screen" launch-prefix="gnome-terminal -- ">
+    <param from="$(var paravan_param_path)"/>
+    <param from="$(var vehicle_info_param_file)"/>
+    <param name="simulation" value="$(var simulation)"/>
+    <param name="feedback_only" value="$(var feedback_only)"/>
+  </node>
+
+  <!-- paravan diagnostics publisher -->
+  <node pkg="paravan_interface" exec="paravan_diag_publisher" name="paravan_diag_publisher" output="screen">
+    <param from="$(var paravan_diag_publisher_param_path)" />
+  </node>
+
+</launch>

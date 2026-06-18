@@ -1,0 +1,12 @@
+/**:
+  ros__parameters:
+    vehicle:
+      type: diagnostic_aggregator/AnalyzerGroup
+      path: vehicle
+      analyzers:
+        vehicle_errors:
+          type: diagnostic_aggregator/GenericAnalyzer
+          path: paravan_diag_publisher
+          startswith: "paravan_diag_publisher"
+          num_items: 2
+          timeout: 2.0

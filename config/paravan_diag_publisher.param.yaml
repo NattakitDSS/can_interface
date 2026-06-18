@@ -1,0 +1,15 @@
+/**:
+  ros__parameters:
+    update_rate: 1.0
+    steering_rpt_timeout_sec: 0.050
+    gas_brake_rpt_timeout_sec: 0.050
+    steering_err_rpt_timeout_sec: 0.050
+    gas_brake_err_rpt_timeout_sec: 0.050
+    throttle_rpt_timeout_sec: 0.050
+    throttle_sensor_rpt_timeout_sec: 0.050
+    steering_init_rpt_timeout_sec: 0.050
+    gas_brake_init_rpt_timeout_sec: 0.050
+    steering_motor_rpt_timeout_sec: 0.200
+    gas_brake_motor_rpt_timeout_sec: 0.200
+    vehicle_rpt_timeout_sec: 0.200
+    system_rpt_timeout_sec: 0.200

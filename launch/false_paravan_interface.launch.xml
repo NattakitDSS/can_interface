@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<launch>
+  
+  <!-- false paravan interface -->
+  <node pkg="can_interface" exec="can_interface" name="paravan_interface" output="screen" launch-prefix="gnome-terminal -- "/>
+
+
+</launch>
